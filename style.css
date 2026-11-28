@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGO */
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 8px 20px;
+}
+
+.nav-link {
+    font-size: 14px;
+    color: white;
+}
+
+.nav-link:hover {
+    color: lightblue;
+}
+
+/* MAIN BACKGROUND */
+.main-section {
+    background-image: url("OBMC Building.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 20px 0;
+    min-height: 500px;
+}
+
+/* HEADING */
+.heading {
+    color: black;
+    padding: 5px;
+}
+
+.heading h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.heading p {
+    font-size: 13px;
+}
+
+/* FORM */
+.card {
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.card h5 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    font-size: 13px;
+}
+
+.btn {
+    font-size: 13px;
+}
+
+/* CONTACT INFO */
+.card-header h5 {
+    margin: 0;
+}
+
+.card-body {
+    font-size: 12px;
+}
+
+.card-body p {
+    margin-bottom: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #212529;
+    color: white;
+    padding: 12px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* MOBILE */
+@media screen and (max-width: 576px) {
+
+    .main-section {
+        padding: 20px 15px;
+    }
+
+    .heading h2 {
+        font-size: 22px;
+    }
+
+    .heading p {
+        font-size: 12px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .navbar .btn {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+}
